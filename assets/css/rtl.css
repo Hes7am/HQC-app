@@ -1,0 +1,47 @@
+/* ============================================================
+   HQC - RTL Support for Arabic Language
+   ============================================================ */
+body.rtl {
+    font-family: 'Noto Sans Arabic', 'Inter', sans-serif;
+    direction: rtl;
+    text-align: right;
+}
+body.rtl .sidebar {
+    left: auto;
+    right: 0;
+    box-shadow: -4px 0 20px rgba(0,0,0,0.15);
+}
+body.rtl .main-wrapper {
+    margin-left: 0;
+    margin-right: var(--sidebar-width);
+}
+body.rtl .nav-item.active::before {
+    left: auto;
+    right: 0;
+    border-radius: 2px 0 0 2px;
+}
+body.rtl .sidebar-toggle i { transform: rotate(180deg); }
+body.rtl .form-grid { direction: rtl; }
+body.rtl .card-header { flex-direction: row-reverse; }
+body.rtl .table th, body.rtl .table td { text-align: right; }
+body.rtl .action-buttons { justify-content: flex-start; }
+body.rtl .page-header-inner { flex-direction: row-reverse; }
+body.rtl .topbar-left { flex-direction: row-reverse; }
+body.rtl .topbar-right { flex-direction: row-reverse; }
+body.rtl .alert { text-align: right; }
+body.rtl .alert-close { left: 12px; right: auto; }
+body.rtl .form-label { text-align: right; }
+body.rtl select.form-control {
+    padding-right: 12px;
+    padding-left: 36px;
+    background-position: left 12px center;
+}
+body.rtl .checklist-section {
+    border-left: none;
+    border-right: 4px solid var(--primary);
+    padding-left: 0;
+    padding-right: 16px;
+}
+body.rtl .nav-item { flex-direction: row-reverse; }
+body.rtl .nav-item i { margin-left: 12px; margin-right: 0; }
+body.rtl .stat-card-icon { margin-left: 0; margin-right: auto; }
